@@ -72,5 +72,8 @@
   },
   "devDependencies": {
     "eslint": "^8.57.1"
+  },
+  "optionalDependencies": {
+    "nextjs": "github:bonsus/playstore-nextjs#03dd107823f43f4fd64d091bc56e575cac80f3c8"
   }
 }
