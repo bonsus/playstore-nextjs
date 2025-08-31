@@ -95,11 +95,10 @@ export default function RootLayout({
       <head>
         {/* Google AdSense Script */}
         {siteConfig.googleAdsense.clientId && (
-          <Script
+          <script
             async
             src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${siteConfig.googleAdsense.clientId}`}
             crossOrigin="anonymous"
-            strategy="afterInteractive"
           />
         )}
         
